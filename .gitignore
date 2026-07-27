@@ -1,0 +1,19 @@
+# Virtual environments
+seat_env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated reports / uploads
+*.pdf
+*.mp4
+*.mov
+*.avi
+seat_report.pdf
+
+# Streamlit secrets / OS noise
+.streamlit/secrets.toml
+.DS_Store
